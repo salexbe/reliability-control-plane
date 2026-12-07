@@ -89,4 +89,4 @@ Please do not commit secrets, access tokens, personal data, production telemetry
 
 ## License
 
-This project is intended to be released under the Apache License 2.0. The license file will be added as part of the repository foundation.
+This project is licensed under the [Apache License, Version 2.0](LICENSE).
