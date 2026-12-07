@@ -58,7 +58,7 @@ These are initial design choices and may be refined as implementation requiremen
 
 ## Roadmap
 
-- [ ] M0 — Product requirements and architecture
+- [x] M0 — Product requirements and architecture
 - [ ] M1 — Repository, development environment, and engineering standards
 - [ ] M2 — Service registry and persistence
 - [ ] M3 — SLO and error-budget engine
